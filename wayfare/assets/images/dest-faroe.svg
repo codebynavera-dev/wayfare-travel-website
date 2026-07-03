@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t3">
+<title id="t3">Line illustration of Faroe Islands cliffs and sea</title>
+<rect width="400" height="300" fill="#0F2A33"/>
+<path d="M0 300 V210 L60 150 L120 220 L180 140 L230 210 L290 130 L340 210 L400 170 V300 Z" fill="#1F6E5C"/>
+<path d="M0 300 V250 Q200 220 400 250 V300 Z" fill="#0D1F2D"/>
+<circle cx="330" cy="60" r="24" fill="#EFF2F0" opacity="0.85"/>
+</svg>

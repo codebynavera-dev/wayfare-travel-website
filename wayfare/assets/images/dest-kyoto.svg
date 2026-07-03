@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t1">
+<title id="t1">Line illustration of Kyoto temple gate and mountains</title>
+<rect width="400" height="300" fill="#12293B"/>
+<circle cx="320" cy="70" r="34" fill="#C9A24B" opacity="0.85"/>
+<path d="M0 190 L70 120 L140 190 Z" fill="none" stroke="#4C7A6E" stroke-width="2"/>
+<path d="M90 210 L180 100 L270 210 Z" fill="none" stroke="#4C7A6E" stroke-width="2"/>
+<path d="M60 300 L60 150 M340 300 L340 150" stroke="#C9A24B" stroke-width="6"/>
+<path d="M40 170 L360 170 L360 182 L40 182 Z" fill="#C9A24B"/>
+<path d="M50 150 L350 150 L350 160 L50 160 Z" fill="#C9A24B"/>
+<path d="M60 182 L60 300 M100 182 L100 300 M300 182 L300 300 M340 182 L340 300" stroke="#0D1F2D" stroke-width="4"/>
+<path d="M0 300 L400 300" stroke="#EFF2F0" stroke-width="2" opacity="0.15"/>
+</svg>

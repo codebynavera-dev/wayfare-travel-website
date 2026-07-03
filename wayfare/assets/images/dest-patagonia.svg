@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t4">
+<title id="t4">Line illustration of jagged Patagonian mountain peaks</title>
+<rect width="400" height="300" fill="#111F2C"/>
+<path d="M0 250 L60 120 L100 180 L150 70 L200 180 L250 100 L300 200 L350 130 L400 220 V300 H0 Z" fill="#16344A"/>
+<path d="M150 70 L165 100 L135 100 Z" fill="#EFF2F0"/>
+<path d="M60 120 L72 145 L48 145 Z" fill="#EFF2F0"/>
+<path d="M250 100 L262 125 L238 125 Z" fill="#EFF2F0"/>
+<path d="M0 300 V270 Q200 250 400 270 V300 Z" fill="#C9A24B" opacity="0.18"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t2">
+<title id="t2">Line illustration of desert dunes at dusk</title>
+<rect width="400" height="300" fill="#1B2B22"/>
+<circle cx="200" cy="90" r="46" fill="#C9A24B"/>
+<path d="M0 220 Q100 160 200 210 T400 200 V300 H0 Z" fill="#24382A"/>
+<path d="M0 260 Q120 210 240 250 T400 240 V300 H0 Z" fill="#0D1F2D"/>
+<path d="M0 220 Q100 160 200 210 T400 200" fill="none" stroke="#C9A24B" stroke-width="1.5" opacity="0.5"/>
+</svg>
